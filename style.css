@@ -1,0 +1,166 @@
+*{background-color: black;}
+.header{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+h1{
+    color: white;
+    font-size:50px;
+}
+
+.navbar{
+    
+    padding-top: 0px;
+    padding-left: 800px; 
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    transition: .3s;
+    
+  
+    margin: 0 50px; 
+}
+.navbar a:hover{
+    color: rgb(13, 13, 118);
+}
+
+.container{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+  padding-left: 50px;
+  padding-top: 80px;
+}
+
+
+.section{
+    color: white;
+    padding-left: 100px;
+    padding-top: 0px;
+ 
+}
+
+.image{
+    padding-top:50px;
+}
+h2{
+    font-size: 50px;
+}
+
+h3{
+    font-size: 30px;
+}
+h4{
+    font-size: 30px;
+}
+ h2,h3,h4,p{
+    margin-top: 5px;
+    margin-bottom:5px;
+ }
+ .contributions{
+
+    color: white;
+    display: flex;
+    justify:center;
+    
+
+ }
+
+ .col{
+    transition: transform 0.10s ease-in-out;
+ }
+
+ .col:hover{
+    transform: scale(1.1);
+ }
+ .headingcontributions{
+    padding-left: 500px;
+    font-size: medium;
+
+
+
+ }
+
+image {
+  width: 200px;
+  height: 200px;
+  transition: transform 0.10s ease-in-out;
+}
+
+.image:hover {
+  transform: scale(1.1);
+}
+
+
+.image {
+  filter: blur(0px);
+  transition: filter 0.5s ease-in-out;
+}
+
+.image:hover {
+  filter: blur(5px);
+}
+
+ 
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding-left: 550px;
+  font-size: 17px;
+}
+
+.footer h5 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #cccccc;
+}
+
+.social-links li {
+  display: inline-block;
+  margin-right: 20px;
+  
+}
+
+.social-links i {
+  font-size: 24px;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.copyright p {
+  margin-left: 500px;
+  margin-top: 0px;
+  padding-top: 0px;
+}
+.footer-divider {
+  border: none;
+  border-top: 1px solid #fff;
+  margin-bottom: 40px;
+}
+
